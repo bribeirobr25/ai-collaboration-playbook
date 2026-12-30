@@ -70,4 +70,4 @@ The templates are starting points. Copy them into **your own** repository, fill 
 
 ## Status and reuse
 
-This is a review candidate, not a production automation. The fictional example is a synthetic exercise and not a real service or guarantee of future performance. A reuse license should be selected by the copyright owner before distribution; MIT is a simple option if the owner wants broad reuse, including commercial use. Until a license is actually adopted, do not assume permission to redistribute or relicense the content beyond rights you already hold. External tools have their own terms and licenses.
+This is a review candidate, not a production automation. The fictional example is a synthetic exercise and not a real service or guarantee of future performance. The playbook and its included example are available under the [MIT License](LICENSE), which permits broad reuse, including commercial use, subject to its notice and disclaimer requirements. External tools have their own terms and licenses.
