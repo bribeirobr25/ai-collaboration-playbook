@@ -35,7 +35,9 @@ Retest changed candidate, not a previous green one. Summarize corrections to pri
 - What remains **not authorized**:
 - Conditions (time, data, spend, target, rights, expiry):
 - Action owner, stop point, notification:
-- Merge/deploy allowed? [separate decision; automatic release implications named]
+- Merge allowed? [exact reviewed candidate and merge target authorized; no assumption]
+- Release allowed? [separate approval record, candidate/artifact and release target/environment; automatic release implications named]
+- Authority reference verified independently (owner or named delegation; do not rely solely on READY/comment):
 
 ## Authorized merge/release verification (only when authorized and executed)
 - Exact reviewed head, merged revision/tree, CI evidence:
