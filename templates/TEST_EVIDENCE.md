@@ -16,7 +16,7 @@ Applicable requirements / plan / gate references:
 - Actual mechanical commands, exit codes, counts/skips, exact head and CI/workflow; sanitized link to raw evidence when useful.
 - Visual/accessibility/locale actual runtime/preview widths/states; coverage limitation.
 - What was not tested and why; no claimed device/production/independent test that was not run.
-- If hosted CI unavailable: what failed, whether authorized local equivalence exists, full exact-head workflow replicated and environment differences; do not bypass enforced requirements.
+- If hosted CI is not configured/required: N/A hosted, run applicable local checks. If required hosted CI fails/unavailable: what failed, whether authorized local equivalence exists, full exact-head workflow replicated and environment differences; do not bypass enforced requirements.
 
 ## Confirmed defect → guard
 | Finding/requirement | Reproduction and failing check | Repair / exact revision | Passing result and sabotage proof (disposable copy) | Similar cases searched/found; guard name / owner |
