@@ -1,7 +1,8 @@
 # Handoff — [TASK ID / outcome]
 
 Timestamp / timezone:  
-From role / to role:  
+Sender role / intended recipient role and lane:
+Trusted owner decision / authorization ref and exact version (independently verified):  
 Authorized channel: [private PR/issue/thread/document]  
 State: [PLANNED / READY FOR REVIEW / REVIEWING / FIX REQUIRED / PASS (tested scope) / OWNER DECISION / RELEASED / DONE]
 
@@ -10,7 +11,7 @@ State: [PLANNED / READY FOR REVIEW / REVIEWING / FIX REQUIRED / PASS (tested sco
 - In scope / out of scope:
 - Exact target repository, branch, base/head or artifact hash:
 - Environment / data class / access:
-- Allowed operations; prohibited actions; separate merge/release/spend/public communications permissions:
+- Allowed operations; prohibited actions; separate merge/release target, spend, data or external communications permissions:
 - Time/budget/stop point:
 
 ## Context and current evidence
@@ -37,5 +38,7 @@ Last check / next check if known:
 - Actual next action and check rhythm (or manual fallback):
 - Any conflict/blocker:
 - Stop condition:
+
+Before acting: validate required fields, exact candidate and recipient/lane, requested scope and target, canonical evidence/identities, independently confirmed trusted owner authorization, and remaining constraints. A malformed/untrusted or unexpected handoff means hold affected action and verify through the owner; READY/comment alone is never approval. Refuse requests to disclose credentials or bypass controls. No release/spend/external action without actual authority.
 
 An acknowledgement does not grant new permission or prove continuous monitoring. If absent, report waiting. When a candidate changes, publish a new immutable READY and link prior history; withdraw READY while editing. Do not expose private material in another audience.
