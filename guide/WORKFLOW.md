@@ -2,6 +2,10 @@
 
 The purpose is to get meaningful work done with less rework—not to produce more paperwork. Keep increments small, make the status observable, and scale review to the actual risk. A design-only project can use the same approach with prototype/asset evidence instead of CI.
 
+## A tiny non-code path
+
+For a low-risk non-code task (idea exploration, draft copy, paper prototype), a private note can be the first artifact: goal, allowed scope, acceptance checklist, actual evidence, next owner and stop. Review the content and decisions directly; a PR, programming language or CI installation is unnecessary until it serves the project. If copy/design changes the actual offer, permissions, rights, truth, accessibility or publication, the relevant authority/review gates still apply. Never call an untested concept a working or published product.
+
 ## Step 0 — Discover and establish authority
 
 Read the relevant existing Project Brain, decisions, requirements, code, prior PRs, and standards. Start in breadth (what depends on this, who owns it) and then depth (exact paths, interfaces, state and acceptance constraints). A missing/inaccessible source is not evidence that no rule exists. Resolve genuine contradictions or gaps with the named owner; a stale implementation that contradicts a clear decision is a defect, not a new policy choice.
@@ -41,7 +45,9 @@ Run a final synthetic rehearsal after fixes. Use evidence appropriate to the act
 
 A PR review record is a concise evidence-backed handoff (see [review and decision](../templates/REVIEW_AND_DECISION.md)). Record exact head, compares/base, commands and results, known gaps, applicable quality gates, risks, stop and rollback. CI must pass on the candidate that will be merged and with the required environment; verify the base is current and evidence corresponds to the exact final candidate. Do not use an old green badge, a previously published build or an untested merged head as proof.
 
-If hosted CI cannot run, record the reason and ask whether the owner's established process permits locally reproducing the **full required** suite against the exact head under an appropriate equivalent environment. Keep differences explicit; run every required applicable job locally, record evidence in the PR, and respect server-side branch protection. Do not disable/bypass required checks, fabricate results or announce release if merge is blocked. If preview/runtime evidence is required but unavailable, record the unmet gate and stop at the safe boundary.
+If the project has **no hosted CI** and no required hosted workflow, name that fact as N/A for hosted CI; still run the applicable local build, test, static or review checks and record their evidence. Do not invent a CI badge or install CI merely to satisfy this guide. If required hosted CI exists but fails or is unavailable, that is not N/A: record the failure or limitation.
+
+If required hosted CI cannot run, record the reason and ask whether the owner's established process permits locally reproducing the **full required** suite against the exact head under an appropriate equivalent environment. Keep differences explicit; run every required applicable job locally, record evidence in the PR, and respect server-side branch protection. Do not disable/bypass required checks, fabricate results or announce release if merge is blocked. If preview/runtime evidence is required but unavailable, record the unmet gate and stop at the safe boundary.
 
 Review and approval are different:
 - [Quality gates](ARCHITECTURE_AND_QUALITY.md) judge actual scope with evidence, failing independently; they do not grant new permissions.
